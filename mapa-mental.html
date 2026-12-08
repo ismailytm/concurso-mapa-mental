@@ -208,20 +208,16 @@
   }
 
   /* ---- link de referências: ícone no canto superior direito do balão ---- */
-  /* ícone só existe em nós COM referências, e só aparece no hover/seleção do nó */
+  /* ícone só existe em nós COM referências, e fica sempre visível */
   .reflink{
     position:absolute; top:-9px; right:-9px;
     width:19px; height:19px; border-radius:50%; padding:0;
     display:flex; align-items:center; justify-content:center;
     background:var(--panel); border:1px solid var(--accent); color:var(--accent);
     cursor:pointer; z-index:4;
-    opacity:0; pointer-events:none;
+    opacity:.85;
     transition:opacity .12s, background .12s, color .12s;
   }
-  /* :not(:has(.toggle:hover)) — passar o mouse sobre o ">"/"<" (que é filho do .node) não revela o ícone */
-  .node:hover:not(:has(> .toggle:hover)) > .reflink,
-  .node.selected > .reflink,
-  .node.refopen > .reflink{ opacity:.85; pointer-events:auto }
   .reflink:hover{ opacity:1; background:var(--accent); color:#fff }
   .reflink svg{width:11px; height:11px; display:block}
 
@@ -1451,7 +1447,7 @@ function layout(){
     } else if(tg){ tg.remove(); }
 
     // ícone de referências (canto superior direito) — SÓ em nós que já têm refs;
-    // aparece apenas no hover/seleção do nó (ver CSS). Adicionar a 1ª ref = botão do #actionbar.
+    // sempre visível (ver CSS). Adicionar a 1ª ref = botão do #actionbar.
     let rl = el.querySelector('.reflink');
     const nrefs = (node.refs && node.refs.length) || 0;
     if(nrefs > 0){
