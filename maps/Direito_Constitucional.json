@@ -1548,86 +1548,1323 @@
               {
                 "id": "no0k3bqcib5f",
                 "label": "Incs. XXX a XXXIV — Herança, consumidor, informação, petição e certidões",
-                "children": [],
+                "children": [
+                  {
+                    "id": "nhui010hnb5f",
+                    "label": "Incs. XXX e XXXI — Herança e sucessão de bens de estrangeiro",
+                    "children": [
+                      {
+                        "id": "ndklnf6myb5f",
+                        "label": "XXX: é garantido o direito de herança",
+                        "children": []
+                      },
+                      {
+                        "id": "n6d279jvdb5f",
+                        "label": "XXXI: bens de estrangeiro situados no País → lei brasileira, em benefício do cônjuge ou filhos\nbrasileiros, sempre que não lhes seja mais favorável a lei pessoal do \"de cujus\"",
+                        "children": []
+                      },
+                      {
+                        "id": "nvvsxs9q1b5f",
+                        "label": "Pegadinha: \"sempre se aplica a lei brasileira\" → ERRADO (vale a lei mais favorável à família brasileira)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 7",
+                        "url": "conteudo/slides/DC2_aula7_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nbo7zdfipb5f",
+                    "label": "Inc. XXXII — Defesa do consumidor",
+                    "children": [
+                      {
+                        "id": "nnff1w1nvb5f",
+                        "label": "O Estado promoverá, NA FORMA DA LEI, a defesa do consumidor",
+                        "children": []
+                      },
+                      {
+                        "id": "nxm0lfyfvb5f",
+                        "label": "Depende de lei — eficácia plena só com o CDC (1990); exceção à aplicação imediata (§ 1º)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 7",
+                        "url": "conteudo/slides/DC2_aula7_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "natellnq4b5f",
+                    "label": "Inc. XXXIII — Direito de informação",
+                    "children": [
+                      {
+                        "id": "nxzc1hw3yb5f",
+                        "label": "Todos podem receber dos órgãos públicos informações de interesse PARTICULAR ou COLETIVO/GERAL,\nno prazo da lei, sob pena de responsabilidade",
+                        "children": []
+                      },
+                      {
+                        "id": "nq6tcdi7lb5f",
+                        "label": "Ressalva: sigilo imprescindível à segurança da sociedade e do Estado (negativa motivada)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 7",
+                        "url": "conteudo/slides/DC2_aula7_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "njweuk8m9b5f",
+                    "label": "Inc. XXXIV — Petição e certidão",
+                    "children": [
+                      {
+                        "id": "n2lulxmopb5f",
+                        "label": "Assegurados a todos, independentemente do pagamento de TAXAS",
+                        "children": []
+                      },
+                      {
+                        "id": "n44xf7lxtb5f",
+                        "label": "a) petição aos Poderes Públicos — em defesa de direitos ou contra ilegalidade ou abuso de poder",
+                        "children": []
+                      },
+                      {
+                        "id": "nkgekx0b4b5f",
+                        "label": "b) certidões em repartições públicas — defesa de direitos e esclarecimento de situações\nde interesse PESSOAL (não alcança dados de terceiros)",
+                        "children": []
+                      },
+                      {
+                        "id": "nxdu31v34b5f",
+                        "label": "Informação (XXXIII) inclui interesse coletivo/geral ≠ certidão (XXXIV, b) só interesse pessoal",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 7",
+                        "url": "conteudo/slides/DC2_aula7_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "n473mp3qwb5f",
                 "label": "Incs. XXXV a XXXVIII — Acesso à Justiça, direito adquirido, juízo de exceção, júri",
-                "children": [],
+                "children": [
+                  {
+                    "id": "nqnq58nutb5f",
+                    "label": "Inc. XXXV — Inafastabilidade da jurisdição",
+                    "children": [
+                      {
+                        "id": "ndusr0rvdb5f",
+                        "label": "\"A lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito\"",
+                        "children": []
+                      },
+                      {
+                        "id": "n1e44znnab5f",
+                        "label": "Jurisdição condicionada — exceções admitidas",
+                        "children": [
+                          {
+                            "id": "nya2lqh3ab5f",
+                            "label": "Habeas data — Súmula 2 STJ: só cabe se houve recusa da autoridade administrativa",
+                            "children": []
+                          },
+                          {
+                            "id": "nos6up3xab5f",
+                            "label": "Lides desportivas — art. 217, § 1º: só após esgotar as instâncias da Justiça Desportiva",
+                            "children": []
+                          },
+                          {
+                            "id": "n9tq9dfqsb5f",
+                            "label": "Reclamação por súmula vinculante contra ato/omissão da Administração —\nLei 11.417/2006, art. 7º, § 1º: só após esgotar as vias administrativas",
+                            "children": []
+                          }
+                        ]
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 7",
+                        "url": "conteudo/slides/DC2_aula7_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nzg9yg7csb5f",
+                    "label": "Inc. XXXVI — Irretroatividade das leis",
+                    "children": [
+                      {
+                        "id": "n1n2zvpq4b5f",
+                        "label": "A lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada",
+                        "children": []
+                      },
+                      {
+                        "id": "n80vdoqyhb5f",
+                        "label": "Direito adquirido: já incorporado ao patrimônio (requisitos cumpridos)",
+                        "children": []
+                      },
+                      {
+                        "id": "nv5u6sa21b5f",
+                        "label": "Ato jurídico perfeito: consumado sob a lei vigente à época",
+                        "children": []
+                      },
+                      {
+                        "id": "nqxkcgwyjb5f",
+                        "label": "Coisa julgada: decisão judicial definitiva (trânsito em julgado)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nrhujt9hhb5f",
+                    "label": "Incs. XXXVII e LIII — Juiz natural",
+                    "children": [
+                      {
+                        "id": "nwlw07zlib5f",
+                        "label": "XXXVII: não haverá juízo ou tribunal de exceção",
+                        "children": []
+                      },
+                      {
+                        "id": "nhlr28nsvb5f",
+                        "label": "LIII: ninguém será processado nem sentenciado senão pela autoridade competente",
+                        "children": []
+                      },
+                      {
+                        "id": "nl3hbk0n5b5f",
+                        "label": "Juiz natural = competência prévia, por regras gerais ≠ juízo de exceção = criado/escolhido\npara o caso, depois do fato",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n6uc0v81kb5f",
+                    "label": "Inc. XXXVIII — Tribunal do Júri",
+                    "children": [
+                      {
+                        "id": "n9o7qxs6nb5f",
+                        "label": "a) plenitude de defesa",
+                        "children": []
+                      },
+                      {
+                        "id": "nl8fuawqjb5f",
+                        "label": "b) sigilo das votações",
+                        "children": []
+                      },
+                      {
+                        "id": "nyyaa36wmb5f",
+                        "label": "c) soberania dos veredictos",
+                        "children": []
+                      },
+                      {
+                        "id": "ndjbiilxbb5f",
+                        "label": "d) competência para julgar os crimes DOLOSOS contra a vida (culposos não vão ao júri)",
+                        "children": []
+                      },
+                      {
+                        "id": "nd35oigy9b5f",
+                        "label": "Plenitude de defesa (só no júri) = defesa técnica + argumentos extrajurídicos ≠ ampla defesa",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "n6ygzki9xb5f",
                 "label": "Incs. XL a LIII — Garantias penais (retroatividade, crimes, penas, extradição)",
-                "children": [],
+                "children": [
+                  {
+                    "id": "n73f2isdsb5f",
+                    "label": "Inc. XL — Retroatividade da lei penal benéfica",
+                    "children": [
+                      {
+                        "id": "n7gmvlh26b5f",
+                        "label": "\"A lei penal não retroagirá, salvo para beneficiar o réu\"",
+                        "children": []
+                      },
+                      {
+                        "id": "n4vdp8ek9b5f",
+                        "label": "Lei mais benéfica retroage (e pode ter ultratividade) · lei mais gravosa não retroage",
+                        "children": []
+                      },
+                      {
+                        "id": "na6tywl7tb5f",
+                        "label": "Abolitio criminis: descriminaliza a conduta — extingue a punibilidade e apaga os antecedentes",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nno87fmdeb5f",
+                    "label": "Inc. XLI — Discriminação atentatória",
+                    "children": [
+                      {
+                        "id": "nwucgz68hb5f",
+                        "label": "A lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais",
+                        "children": []
+                      },
+                      {
+                        "id": "njmqsbl10b5f",
+                        "label": "Cuidado: a CF NÃO fixa a pena — quem tipifica e comina é a lei",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n6bykau1mb5f",
+                    "label": "Incs. XLII a XLIV — Crimes inafiançáveis e imprescritíveis (RAÇÃO · 3TH)",
+                    "children": [
+                      {
+                        "id": "nnw3bm6mtb5f",
+                        "label": "RAÇÃO — RAcismo (XLII, sujeito a reclusão) + AÇÃO de grupos armados, civis ou militares,\ncontra a ordem constitucional e o Estado Democrático (XLIV) → INAFIANÇÁVEIS e IMPRESCRITÍVEIS",
+                        "children": []
+                      },
+                      {
+                        "id": "n1txl36ufb5f",
+                        "label": "3TH (XLIII) — Tortura · Tráfico de drogas · Terrorismo · Hediondos → inafiançáveis e\ninsuscetíveis de graça ou anistia (STF: nem indulto) — mas PRESCREVEM",
+                        "children": []
+                      },
+                      {
+                        "id": "na464yi01b5f",
+                        "label": "3TH: respondem os mandantes, os executores e os que, podendo evitá-los, se omitirem",
+                        "children": []
+                      },
+                      {
+                        "id": "nqrsfwgxab5f",
+                        "label": "STF (HC 154.248) + Lei 14.532/2023: injúria racial é racismo → imprescritível",
+                        "children": []
+                      },
+                      {
+                        "id": "ni4uqhmseb5f",
+                        "label": "STF (ADO 26 e MI 4.733): homofobia e transfobia enquadradas na Lei do Racismo\n(Lei 7.716/1989) até lei específica",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 8",
+                        "url": "conteudo/slides/DC2_aula8_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nbvw0y231b5f",
+                    "label": "Inc. XLV — Intranscendência da pena",
+                    "children": [
+                      {
+                        "id": "ng9armfscb5f",
+                        "label": "Nenhuma pena passará da pessoa do condenado",
+                        "children": []
+                      },
+                      {
+                        "id": "nzfcal62gb5f",
+                        "label": "Reparação do dano e perdimento de bens podem atingir os sucessores, até o limite\ndo patrimônio transferido",
+                        "children": []
+                      },
+                      {
+                        "id": "n5dnbct16b5f",
+                        "label": "Cuidado: MULTA É PENA → não passa aos herdeiros",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nc327ylkwb5f",
+                    "label": "Inc. XLVI — Individualização da pena e penas permitidas",
+                    "children": [
+                      {
+                        "id": "nrqvgg1z7b5f",
+                        "label": "A lei regula a individualização da pena; o juiz aplica a cada agente, coautor e partícipe",
+                        "children": []
+                      },
+                      {
+                        "id": "nctcpl9hnb5f",
+                        "label": "Permitidas (\"entre outras\" — rol EXEMPLIFICATIVO): privação ou restrição da liberdade ·\nperda de bens · multa · prestação social alternativa · suspensão ou interdição de direitos",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nkbwlu3szb5f",
+                    "label": "Inc. XLVII — Penas proibidas",
+                    "children": [
+                      {
+                        "id": "niivgfe7sb5f",
+                        "label": "Morte — salvo guerra declarada (art. 84, XIX)",
+                        "children": []
+                      },
+                      {
+                        "id": "n8kgqmxssb5f",
+                        "label": "Caráter perpétuo",
+                        "children": []
+                      },
+                      {
+                        "id": "nup10zcyfb5f",
+                        "label": "Trabalhos forçados",
+                        "children": []
+                      },
+                      {
+                        "id": "nsgdgccftb5f",
+                        "label": "Banimento",
+                        "children": []
+                      },
+                      {
+                        "id": "nzzduw2ssb5f",
+                        "label": "Cruéis",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n4ot2ysyrb5f",
+                    "label": "Incs. XLVIII a L — Direitos dos presos (NIS)",
+                    "children": [
+                      {
+                        "id": "nxvhgqr1cb5f",
+                        "label": "XLVIII: estabelecimentos distintos conforme a Natureza do delito, a Idade e o Sexo (NIS)",
+                        "children": []
+                      },
+                      {
+                        "id": "njhwe2vr3b5f",
+                        "label": "XLIX: respeito à integridade física e moral do preso",
+                        "children": []
+                      },
+                      {
+                        "id": "ntgdatc0nb5f",
+                        "label": "L: presidiárias podem permanecer com os filhos durante o período de amamentação\n(a CF não fixa prazo)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n6ndw3jylb5f",
+                    "label": "Inc. LI — Extradição de brasileiro",
+                    "children": [
+                      {
+                        "id": "nkoy0riekb5f",
+                        "label": "Brasileiro NATO: NUNCA é extraditado",
+                        "children": []
+                      },
+                      {
+                        "id": "nvl9vhj1sb5f",
+                        "label": "NATURALIZADO pode ser: crime comum praticado ANTES da naturalização ·\ntráfico de drogas, a QUALQUER tempo (antes ou depois)",
+                        "children": []
+                      },
+                      {
+                        "id": "n70fkd6kwb5f",
+                        "label": "Naturalizado, crime comum DEPOIS da naturalização → não é extraditado",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "ns81oagqzb5f",
+                    "label": "Inc. LII — Extradição de estrangeiro",
+                    "children": [
+                      {
+                        "id": "n3mhyg70zb5f",
+                        "label": "Não será concedida extradição de estrangeiro por crime POLÍTICO ou DE OPINIÃO",
+                        "children": []
+                      },
+                      {
+                        "id": "nlvkgoqrgb5f",
+                        "label": "Crime comum → em regra, pode haver extradição",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "npvttpykub5f",
                 "label": "Incs. LIV a LXVII — Devido processo, provas e prisão",
-                "children": [],
+                "children": [
+                  {
+                    "id": "ns3kiilw9b5f",
+                    "label": "Incs. LIV e LV — Devido processo legal, contraditório e ampla defesa",
+                    "children": [
+                      {
+                        "id": "nngjds0s8b5f",
+                        "label": "LIV: ninguém será privado da liberdade ou de seus bens sem o devido processo legal",
+                        "children": []
+                      },
+                      {
+                        "id": "nbhih4t6db5f",
+                        "label": "LV: processo JUDICIAL ou ADMINISTRATIVO e acusados em geral → contraditório e ampla defesa,\ncom os meios e recursos a ela inerentes",
+                        "children": []
+                      },
+                      {
+                        "id": "nxvg2daymb5f",
+                        "label": "Contraditório = ciência + participação · ampla defesa = todos os meios e recursos legais\n· plenitude de defesa = só no júri",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nmk33neecb5f",
+                    "label": "Inc. LVI — Provas ilícitas",
+                    "children": [
+                      {
+                        "id": "n7y1u0u93b5f",
+                        "label": "Inadmissíveis, no processo, as provas obtidas por meios ilícitos",
+                        "children": []
+                      },
+                      {
+                        "id": "neffyulewb5f",
+                        "label": "Ex. clássico: interceptação telefônica sem ordem judicial",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nyxljiw7pb5f",
+                    "label": "Inc. LVII — Presunção de inocência",
+                    "children": [
+                      {
+                        "id": "ngfz1iz3nb5f",
+                        "label": "Ninguém será considerado culpado até o TRÂNSITO EM JULGADO de sentença penal condenatória",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nkwlsv0atb5f",
+                    "label": "Incs. LVIII a LX — Identificação criminal, ação privada subsidiária, publicidade",
+                    "children": [
+                      {
+                        "id": "n4ii8qnoeb5f",
+                        "label": "LVIII: o civilmente identificado não será identificado criminalmente, salvo hipóteses da lei",
+                        "children": []
+                      },
+                      {
+                        "id": "nqs4xytb5b5f",
+                        "label": "LIX: ação privada nos crimes de ação pública, se esta não for intentada no prazo legal\n(inércia do MP — se ele pediu diligências no prazo, não há inércia)",
+                        "children": []
+                      },
+                      {
+                        "id": "n26p9jy3yb5f",
+                        "label": "LX: a lei só restringe a publicidade dos atos processuais para defender a intimidade\nou quando o interesse social exigir",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nqxbkdfu8b5f",
+                    "label": "Inc. LXI — Prisão: flagrante ou ordem judicial",
+                    "children": [
+                      {
+                        "id": "ngp4rmz8db5f",
+                        "label": "Só em flagrante delito ou por ordem ESCRITA e FUNDAMENTADA de autoridade judiciária competente",
+                        "children": []
+                      },
+                      {
+                        "id": "nzftyvijgb5f",
+                        "label": "Exceções: transgressão militar e crime PROPRIAMENTE militar, definidos em lei\n(crime impropriamente militar não entra)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 10",
+                        "url": "conteudo/slides/DC2_aula10_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nqn1tfdysb5f",
+                    "label": "Incs. LXII a LXVI — Garantias do preso",
+                    "children": [
+                      {
+                        "id": "n5prpi2j7b5f",
+                        "label": "LXII: prisão e local comunicados IMEDIATAMENTE ao juiz competente e à família\nou pessoa indicada (não \"em 24h\")",
+                        "children": []
+                      },
+                      {
+                        "id": "nak9nto1vb5f",
+                        "label": "LXIII: direito de permanecer calado (não autoincriminação); assistência da família e de advogado",
+                        "children": []
+                      },
+                      {
+                        "id": "nszn5au0hb5f",
+                        "label": "LXIV: identificação dos responsáveis pela prisão ou pelo interrogatório policial",
+                        "children": []
+                      },
+                      {
+                        "id": "nc510nl39b5f",
+                        "label": "LXV: prisão ilegal será imediatamente RELAXADA pela autoridade judiciária (não \"revogada\")",
+                        "children": []
+                      },
+                      {
+                        "id": "ns4x5rk6ub5f",
+                        "label": "LXVI: ninguém será levado à prisão ou nela mantido quando a lei admitir liberdade provisória,\ncom ou sem fiança",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 9",
+                        "url": "conteudo/slides/DC2_aula9_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n6j4hxfceb5f",
+                    "label": "Inc. LXVII — Prisão civil por dívida",
+                    "children": [
+                      {
+                        "id": "nvk5q26d4b5f",
+                        "label": "Texto da CF: 2 exceções — devedor de alimentos (inadimplemento voluntário e inescusável)\ne depositário infiel",
+                        "children": []
+                      },
+                      {
+                        "id": "nrquwhrumb5f",
+                        "label": "STF: só 1 — devedor de alimentos. SV 25: é ilícita a prisão civil do depositário infiel,\nqualquer que seja a modalidade do depósito (Pacto de São José — status supralegal)",
+                        "children": []
+                      },
+                      {
+                        "id": "ng4lc6hcub5f",
+                        "label": "Questão literal → 2 hipóteses · questão \"segundo o STF\" → só alimentos",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "n2bbgoz6nb5f",
                 "label": "Incs. LXVIII a LXXIII — Remédios constitucionais (HC, MS, MI, HD, ação popular)",
-                "children": [],
+                "children": [
+                  {
+                    "id": "n2dzwavfzb5f",
+                    "label": "Inc. LXVIII — Habeas corpus",
+                    "children": [
+                      {
+                        "id": "ninodnmgpb5f",
+                        "label": "Violência ou coação, ou ameaça, à liberdade de LOCOMOÇÃO, por ilegalidade ou abuso de poder",
+                        "children": []
+                      },
+                      {
+                        "id": "n7fkydsogb5f",
+                        "label": "Só locomoção — profissão, reunião, expressão etc. não cabem em HC",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "np2iq7vwhb5f",
+                    "label": "Incs. LXIX e LXX — Mandado de segurança individual e coletivo",
+                    "children": [
+                      {
+                        "id": "n6a4qawqzb5f",
+                        "label": "LXIX: direito líquido e certo, não amparado por HC ou HD — contra autoridade pública ou agente\nde PJ no exercício de atribuições do Poder Público",
+                        "children": []
+                      },
+                      {
+                        "id": "ndk4rwuu7b5f",
+                        "label": "Prova PRÉ-CONSTITUÍDA — se precisar de perícia ou testemunha, não cabe MS",
+                        "children": []
+                      },
+                      {
+                        "id": "nt4ynxdptb5f",
+                        "label": "LXX — MS coletivo: a) partido político com representação no Congresso Nacional\n(basta 1 deputado ou 1 senador)",
+                        "children": []
+                      },
+                      {
+                        "id": "n7ugwxsmrb5f",
+                        "label": "LXX, b) organização sindical, entidade de classe ou associação legalmente constituída e em\nfuncionamento há pelo menos 1 ano (o prazo de 1 ano é SÓ para associação)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n89bmm6rtb5f",
+                    "label": "Inc. LXXI — Mandado de injunção",
+                    "children": [
+                      {
+                        "id": "nqm09w3klb5f",
+                        "label": "Falta de norma regulamentadora torna inviável o exercício de direitos e liberdades\nconstitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n2hyhr84rb5f",
+                    "label": "Inc. LXXII — Habeas data",
+                    "children": [
+                      {
+                        "id": "nlwmxbaheb5f",
+                        "label": "a) conhecer informações relativas à pessoa do impetrante em registros ou bancos de dados\nde entidades governamentais ou de caráter público (ex.: SPC, Serasa)",
+                        "children": []
+                      },
+                      {
+                        "id": "npefr2q1ib5f",
+                        "label": "b) retificar dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo",
+                        "children": []
+                      },
+                      {
+                        "id": "n5yak9046b5f",
+                        "label": "Personalíssimo (só dados próprios) · exige recusa administrativa prévia (Súmula 2 STJ)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n81zsr2o3b5f",
+                    "label": "Inc. LXXIII — Ação popular",
+                    "children": [
+                      {
+                        "id": "nmrdaeneob5f",
+                        "label": "Qualquer CIDADÃO (título de eleitor) — anular ato lesivo ao patrimônio público ou de entidade\nde que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio\nhistórico e cultural",
+                        "children": []
+                      },
+                      {
+                        "id": "nd3ui4ezcb5f",
+                        "label": "Autor isento de custas e ônus da sucumbência, SALVO comprovada má-fé",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 11",
+                        "url": "conteudo/slides/DC2_aula11_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "ns7tucow9b5f",
                 "label": "Incs. LXXIV a LXXIX — Assistência jurídica, gratuidades, duração razoável, dados pessoais",
-                "children": [],
+                "children": [
+                  {
+                    "id": "n7vq00ru3b5f",
+                    "label": "Inc. LXXIV — Assistência jurídica",
+                    "children": [
+                      {
+                        "id": "n8ovzvq3kb5f",
+                        "label": "Integral e gratuita aos que comprovarem insuficiência de recursos (Defensoria Pública)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nkr2seskqb5f",
+                    "label": "Inc. LXXV — Erro judiciário",
+                    "children": [
+                      {
+                        "id": "nmyzwwkmkb5f",
+                        "label": "O Estado indenizará o condenado por erro judiciário e quem ficar preso além do tempo\nfixado na sentença",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nzs9iathdb5f",
+                    "label": "Incs. LXXVI e LXXVII — Gratuidades",
+                    "children": [
+                      {
+                        "id": "nxx1mikskb5f",
+                        "label": "LXXVI: registro civil de nascimento e certidão de óbito gratuitos para os reconhecidamente\npobres, na forma da lei",
+                        "children": []
+                      },
+                      {
+                        "id": "nxmzdqc0sb5f",
+                        "label": "LXXVII: HC e HD SEMPRE gratuitos; atos necessários ao exercício da cidadania, na forma da lei",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nql6o77tzb5f",
+                    "label": "Inc. LXXVIII — Duração razoável do processo",
+                    "children": [
+                      {
+                        "id": "n9ylmhf6yb5f",
+                        "label": "No âmbito JUDICIAL e ADMINISTRATIVO: razoável duração do processo e meios de celeridade",
+                        "children": []
+                      },
+                      {
+                        "id": "n3ejvtoszb5f",
+                        "label": "Alcança também o inquérito policial · não autoriza suprimir contraditório e ampla defesa",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n4v1cf2y3b5f",
+                    "label": "Inc. LXXIX — Proteção de dados pessoais",
+                    "children": [
+                      {
+                        "id": "n14p1hf0qb5f",
+                        "label": "Assegurado, nos termos da lei, inclusive nos meios digitais (EC 115/2022)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               },
               {
                 "id": "ne0i6m3e7b5f",
                 "label": "§§ 1º a 4º — Aplicabilidade imediata, rol aberto, tratados de direitos humanos, TPI",
-                "children": [],
+                "children": [
+                  {
+                    "id": "napw0b3f0b5f",
+                    "label": "§ 1º — Aplicação imediata",
+                    "children": [
+                      {
+                        "id": "n6d6o7610b5f",
+                        "label": "Normas definidoras dos direitos e garantias fundamentais têm aplicação imediata",
+                        "children": []
+                      },
+                      {
+                        "id": "nbwu4cg48b5f",
+                        "label": "Não é absoluto: quando a CF diz \"na forma da lei\", depende de lei (ex.: XXXII — consumidor)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "n6vnk7khnb5f",
+                    "label": "§ 2º — Rol aberto",
+                    "children": [
+                      {
+                        "id": "n4q2eypoeb5f",
+                        "label": "Não exclui outros direitos decorrentes do regime e dos princípios da CF ou de tratados\n→ rol EXEMPLIFICATIVO (admite direitos implícitos)",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nodgbnh8tb5f",
+                    "label": "§ 3º — Tratados de direitos humanos",
+                    "children": [
+                      {
+                        "id": "nu7x5acyub5f",
+                        "label": "Aprovados em CADA Casa do Congresso, em 2 TURNOS, por 3/5 dos votos → equivalentes\nàs emendas constitucionais",
+                        "children": []
+                      },
+                      {
+                        "id": "nn2zak9zub5f",
+                        "label": "Só tratados de DIREITOS HUMANOS seguem esse rito",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  },
+                  {
+                    "id": "nwu98ykcob5f",
+                    "label": "§ 4º — Tribunal Penal Internacional",
+                    "children": [
+                      {
+                        "id": "nk47kjkddb5f",
+                        "label": "O Brasil se submete à jurisdição de TPI a cuja criação tenha manifestado adesão",
+                        "children": []
+                      }
+                    ],
+                    "refs": [
+                      {
+                        "label": "CF/88 — art. 5º (Planalto)",
+                        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                        "kind": "cf"
+                      },
+                      {
+                        "label": "Slide DC2 — aula 12",
+                        "url": "conteudo/slides/DC2_aula12_slide.pdf",
+                        "kind": "slide"
+                      }
+                    ],
+                    "collapsed": true
+                  }
+                ],
                 "refs": [
                   {
                     "label": "CF/88 — art. 5º (Planalto)",
                     "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
                     "kind": "cf"
                   }
-                ]
+                ],
+                "collapsed": true
               }
             ],
             "refs": [
