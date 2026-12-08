@@ -617,7 +617,8 @@
             "url": "conteudo/figuras/dc1/aula4p5_principios-fundamentais-consolidado.png",
             "kind": "figura"
           }
-        ]
+        ],
+        "collapsed": true
       },
       {
         "id": "n1pzwo4kb5f",
@@ -626,7 +627,1009 @@
           {
             "id": "no1ea94yb5f",
             "label": "Cap. I — Dos Direitos e Deveres Individuais e Coletivos (art. 5º)",
-            "children": [],
+            "children": [
+              {
+                "id": "nw0db5nzjb5f",
+                "label": "Caput — destinatários e direitos (V L I S P)",
+                "children": [
+                  {
+                    "id": "n126wfydmb5f",
+                    "label": "\"Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros\ne aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade,\nà segurança e à propriedade, nos termos seguintes\"",
+                    "children": []
+                  },
+                  {
+                    "id": "n005lucieb5f",
+                    "label": "V — Vida",
+                    "children": []
+                  },
+                  {
+                    "id": "n5lbtnf1qb5f",
+                    "label": "L — Liberdade",
+                    "children": []
+                  },
+                  {
+                    "id": "niegnda87b5f",
+                    "label": "I — Igualdade",
+                    "children": []
+                  },
+                  {
+                    "id": "nz8glyxt2b5f",
+                    "label": "S — Segurança",
+                    "children": []
+                  },
+                  {
+                    "id": "n3511ahbqb5f",
+                    "label": "P — Propriedade",
+                    "children": []
+                  },
+                  {
+                    "id": "nvnq7zapbb5f",
+                    "label": "\"Nos termos seguintes\" → remete aos incisos (art. 5º: 79 incisos e 4 parágrafos)",
+                    "children": []
+                  },
+                  {
+                    "id": "nmqfuo1jeb5f",
+                    "label": "Destinatários — letra da CF (prova objetiva): brasileiros e estrangeiros residentes no País",
+                    "children": []
+                  },
+                  {
+                    "id": "ny97vuglub5f",
+                    "label": "Destinatários — STF/doutrina: todas as pessoas, físicas ou jurídicas, nacionais ou estrangeiras\n(residentes ou não), desde que o direito seja compatível com a natureza do titular",
+                    "children": []
+                  },
+                  {
+                    "id": "nnv9lw983b5f",
+                    "label": "Estrangeiro: NÃO tem direitos políticos (nem votar, nem ser votado)",
+                    "children": []
+                  },
+                  {
+                    "id": "n5qf4pp6rb5f",
+                    "label": "Estrangeiro pode impetrar habeas corpus pessoalmente, sem advogado — desde que em português",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 1",
+                    "url": "conteudo/slides/DC2_aula1_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nveu0chiob5f",
+                "label": "Direito à vida (caput)",
+                "children": [
+                  {
+                    "id": "nh9i20hmub5f",
+                    "label": "Vida = existência digna (art. 1º, III — dignidade da pessoa humana) + mínimo existencial",
+                    "children": []
+                  },
+                  {
+                    "id": "njf0wzw12b5f",
+                    "label": "Aborto: regra = proteção do nascituro (crime)\nexceções: risco de vida da gestante · gravidez resultante de estupro",
+                    "children": []
+                  },
+                  {
+                    "id": "nw32lszdcb5f",
+                    "label": "Pegadinha: \"direito à vida = nascer vivo\" → incompleto (inclui vida digna)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 1",
+                    "url": "conteudo/slides/DC2_aula1_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nb1cmt4zbb5f",
+                "label": "Inc. I — Igualdade",
+                "children": [
+                  {
+                    "id": "ncbw1tz72b5f",
+                    "label": "\"Homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição\"",
+                    "children": []
+                  },
+                  {
+                    "id": "nqaqdmlheb5f",
+                    "label": "Igualdade FORMAL: na lei (legislador) e perante a lei (aplicador)\n\"todos são iguais, sem distinção de qualquer natureza\" → aplicação impessoal (art. 37)",
+                    "children": []
+                  },
+                  {
+                    "id": "n8vjz8317b5f",
+                    "label": "Igualdade MATERIAL: tratar os desiguais de maneira desigual, na medida em que se desigualam\n→ igualdade de oportunidades",
+                    "children": []
+                  },
+                  {
+                    "id": "n94xxkppkb5f",
+                    "label": "Ex. de igualdade material: vagas reservadas para PcD em concurso · previdência diferenciada\nhomem × mulher · Lei Maria da Penha",
+                    "children": []
+                  },
+                  {
+                    "id": "nw059y9w5b5f",
+                    "label": "Ações afirmativas: políticas públicas TRANSITÓRIAS para garantir a igualdade material\n(cessam quando atingida a igualdade real) — ex.: cotas nas universidades públicas",
+                    "children": []
+                  },
+                  {
+                    "id": "nrnuxi6ylb5f",
+                    "label": "\"Nos termos desta Constituição\" (inc. I) ≠ \"nos termos seguintes\" (caput):\na CF e leis compatíveis podem diferenciar homens e mulheres",
+                    "children": []
+                  },
+                  {
+                    "id": "n7vzeulhdb5f",
+                    "label": "Pegadinha: \"qualquer distinção entre homens e mulheres é inconstitucional\" → ERRADO",
+                    "children": []
+                  },
+                  {
+                    "id": "nhefc9qozb5f",
+                    "label": "Parecer da AGU aprovado pelo Presidente → normativo e obrigatório em todo o Executivo federal",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 1",
+                    "url": "conteudo/slides/DC2_aula1_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n9ph1u1zgb5f",
+                "label": "Inc. II — Legalidade × reserva legal (inc. XXXIX)",
+                "children": [
+                  {
+                    "id": "nedh4l9yab5f",
+                    "label": "II: \"ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei\"",
+                    "children": []
+                  },
+                  {
+                    "id": "nxy6ddlieb5f",
+                    "label": "LEGALIDADE = lei em sentido AMPLO: lei em sentido estrito + ato administrativo normativo\n(fundamentado em lei)",
+                    "children": []
+                  },
+                  {
+                    "id": "n0zvqctgqb5f",
+                    "label": "RESERVA LEGAL = lei em sentido ESTRITO apenas — XXXIX: \"não há crime sem lei anterior\nque o defina, nem pena sem prévia cominação legal\"",
+                    "children": []
+                  },
+                  {
+                    "id": "nl1otmwnfb5f",
+                    "label": "Reserva legal ABSOLUTA: lei formal regulamenta integralmente\nex.: lei específica CRIA autarquia (art. 37, XIX)",
+                    "children": []
+                  },
+                  {
+                    "id": "nc50tw20eb5f",
+                    "label": "Reserva legal RELATIVA: lei traz só os parâmetros gerais, ato infralegal detalha\nex.: lei AUTORIZA e decreto cria empresa pública / SEM (art. 37, XIX)",
+                    "children": []
+                  },
+                  {
+                    "id": "n3e7rbh8zb5f",
+                    "label": "Medida provisória e ato administrativo NÃO criam crime nem aumentam pena",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 2",
+                    "url": "conteudo/slides/DC2_aula2_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nre7krra6b5f",
+                "label": "Inc. III — Vedação à tortura",
+                "children": [
+                  {
+                    "id": "nvh5im6alb5f",
+                    "label": "\"Ninguém será submetido a tortura nem a tratamento desumano ou degradante\"",
+                    "children": []
+                  },
+                  {
+                    "id": "njguwmnevb5f",
+                    "label": "Decorre do direito à vida (vida digna)",
+                    "children": []
+                  },
+                  {
+                    "id": "nupy0xftsb5f",
+                    "label": "Direito ABSOLUTO — não admite flexibilização por ponderação",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 2",
+                    "url": "conteudo/slides/DC2_aula2_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "npxpxiivdb5f",
+                "label": "Incs. IV e V — Manifestação do pensamento e direito de resposta",
+                "children": [
+                  {
+                    "id": "nmqhjke3yb5f",
+                    "label": "IV: é livre a manifestação do pensamento, sendo VEDADO O ANONIMATO (permite responsabilizar)",
+                    "children": []
+                  },
+                  {
+                    "id": "ntt52nl77b5f",
+                    "label": "V: direito de resposta proporcional ao agravo, ALÉM da indenização por dano material,\nmoral ou à imagem — \"ou\" ADITIVO (cumuláveis)",
+                    "children": []
+                  },
+                  {
+                    "id": "nk8csbt9nb5f",
+                    "label": "Proporcional ao agravo = mesmo meio, alcance, tempo e destaque da ofensa",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 2",
+                    "url": "conteudo/slides/DC2_aula2_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nxlehupywb5f",
+                "label": "Incs. VI e VII — Liberdade de consciência e crença · assistência religiosa",
+                "children": [
+                  {
+                    "id": "nvhzmooplb5f",
+                    "label": "VI: inviolável a liberdade de consciência e de crença; livre exercício dos cultos;\nproteção, na forma da lei, aos locais de culto e liturgias",
+                    "children": []
+                  },
+                  {
+                    "id": "n7lcqtcvqb5f",
+                    "label": "Proteção a templos e liturgias = segurança pública, NÃO fere a laicidade",
+                    "children": []
+                  },
+                  {
+                    "id": "niraxnclhb5f",
+                    "label": "Estado laico (art. 19, I; ADPF 54): neutro — não pode estabelecer cultos, subvencioná-los,\nembaraçar-lhes o funcionamento nem manter aliança",
+                    "children": []
+                  },
+                  {
+                    "id": "n2sq8ahnlb5f",
+                    "label": "VII: assistência religiosa, nos termos da lei, nas entidades civis e militares de internação\ncoletiva (hospitais, presídios) — o Estado só FRANQUEIA o acesso; não presta nem custeia",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 3",
+                    "url": "conteudo/slides/DC2_aula3_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "ntwmd6gqsb5f",
+                "label": "Inc. VIII — Escusa de consciência",
+                "children": [
+                  {
+                    "id": "n6uyphcm8b5f",
+                    "label": "Ninguém será privado de direitos por crença religiosa ou convicção filosófica ou política…",
+                    "children": []
+                  },
+                  {
+                    "id": "n1oaanq5qb5f",
+                    "label": "…SALVO dupla recusa: invocar para se eximir de obrigação legal a todos imposta\nE recusar-se a cumprir prestação alternativa fixada em lei",
+                    "children": []
+                  },
+                  {
+                    "id": "nb04xc3elb5f",
+                    "label": "Ex.: serviço militar obrigatório (art. 143) — em tempo de paz, mulheres e eclesiásticos são isentos",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 3",
+                    "url": "conteudo/slides/DC2_aula3_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nw0zb2jyzb5f",
+                "label": "Inc. IX — Liberdade de expressão e vedação à censura prévia",
+                "children": [
+                  {
+                    "id": "nc1ukbh9cb5f",
+                    "label": "Livre a expressão da atividade intelectual, artística, científica e de comunicação,\nindependentemente de censura ou licença",
+                    "children": []
+                  },
+                  {
+                    "id": "nica8is0fb5f",
+                    "label": "Biografia sem autorização do biografado (ADI 4.815) — danos resolvidos depois (reparação)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 3",
+                    "url": "conteudo/slides/DC2_aula3_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n00tpn5yeb5f",
+                "label": "Inc. X — Intimidade, vida privada, honra e imagem · sigilo bancário",
+                "children": [
+                  {
+                    "id": "nrotgmdo0b5f",
+                    "label": "Invioláveis; assegurada indenização por dano material OU moral — \"ou\" ADITIVO (cumula)",
+                    "children": []
+                  },
+                  {
+                    "id": "n8b08ymvnb5f",
+                    "label": "Sigilo bancário — PODEM afastar: Poder Judiciário · CPIs federais, estaduais e distritais\n(art. 58, § 3º) · Administração tributária (LC 105/2001, art. 6º; ADIs 2.390, 2.386, 2.397, 2.859)",
+                    "children": []
+                  },
+                  {
+                    "id": "nwm0qt8g5b5f",
+                    "label": "Sigilo bancário — NÃO podem afastar (precisam de ordem judicial):\nMinistério Público · Polícia judiciária · CPIs municipais",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 3",
+                    "url": "conteudo/slides/DC2_aula3_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n5ycpmgshb5f",
+                "label": "Inc. XI — Inviolabilidade domiciliar",
+                "children": [
+                  {
+                    "id": "noxck5zc2b5f",
+                    "label": "\"3 + 1\": flagrante delito · desastre · prestar socorro (QUALQUER hora)\n+ determinação judicial (SÓ durante o dia)",
+                    "children": []
+                  },
+                  {
+                    "id": "ngbkfntqzb5f",
+                    "label": "Casa: compartimento habitado · aposento OCUPADO de habitação coletiva (quarto de hotel)\n· compartimento privado onde se exerce profissão (parte reservada de escritório/consultório)",
+                    "children": []
+                  },
+                  {
+                    "id": "nl3nl2q4qb5f",
+                    "label": "Titular: quem ocupa o local — vale até contra o proprietário do imóvel",
+                    "children": []
+                  },
+                  {
+                    "id": "njfvzd5fqb5f",
+                    "label": "Dia: físico-astronômico (da aurora ao crepúsculo) · cronológico (6h às 18h)\n→ usar o critério do enunciado",
+                    "children": []
+                  },
+                  {
+                    "id": "nin5dxb6db5f",
+                    "label": "Diligência iniciada de dia pode prosseguir à noite",
+                    "children": []
+                  },
+                  {
+                    "id": "n9sc2krrbb5f",
+                    "label": "Lei 13.869/2019 (Abuso de Autoridade): cumprir mandado de busca domiciliar\napós as 21h ou antes das 5h = crime (e a CF continua exigindo \"durante o dia\")",
+                    "children": []
+                  },
+                  {
+                    "id": "nt46s9boab5f",
+                    "label": "STF: escuta em escritório de advocacia à noite, com ordem judicial, é válida —\ninviolabilidade relativa; não protege o advogado acusado do crime",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 4",
+                    "url": "conteudo/slides/DC2_aula4_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nwwzr3huub5f",
+                "label": "Inc. XII — Sigilo da correspondência e das comunicações",
+                "children": [
+                  {
+                    "id": "ntybgdb0mb5f",
+                    "label": "Protege: correspondência · comunicações telegráficas · de dados · telefônicas",
+                    "children": []
+                  },
+                  {
+                    "id": "n0up8hwryb5f",
+                    "label": "Só a TELEFÔNICA tem exceção expressa: ordem judicial (juiz criminal), na forma da lei,\npara investigação criminal ou instrução processual penal",
+                    "children": []
+                  },
+                  {
+                    "id": "nbza0jn6vb5f",
+                    "label": "Prova emprestada: a interceptação válida pode ser usada no cível, trabalhista e PAD\n(com contraditório)",
+                    "children": []
+                  },
+                  {
+                    "id": "ndottefamb5f",
+                    "label": "Os demais sigilos NÃO são absolutos — ex.: LEP, art. 41: carta de preso pode ser\ninterceptada (STF validou)",
+                    "children": []
+                  },
+                  {
+                    "id": "ngi894t5qb5f",
+                    "label": "STF: gravação por um dos interlocutores, sem o outro saber, é prova LÍCITA\nTST: monitorar e-mail corporativo não viola o inc. XII",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 4",
+                    "url": "conteudo/slides/DC2_aula4_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nrkcxmef6b5f",
+                "label": "Inc. XIII — Liberdade profissional",
+                "children": [
+                  {
+                    "id": "ngdmsjxv2b5f",
+                    "label": "Livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações\nprofissionais que a lei estabelecer",
+                    "children": []
+                  },
+                  {
+                    "id": "n2anuyehob5f",
+                    "label": "Norma de eficácia CONTIDA",
+                    "children": []
+                  },
+                  {
+                    "id": "nb4ptz2wyb5f",
+                    "label": "STF: lei só pode restringir profissão com potencial lesivo\n(advogado, médico: sim · músico: não)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 5",
+                    "url": "conteudo/slides/DC2_aula5_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "npi2lh8gub5f",
+                "label": "Inc. XIV — Acesso à informação e sigilo da fonte",
+                "children": [
+                  {
+                    "id": "nguor01qzb5f",
+                    "label": "Acesso à informação assegurado a todos; resguardado o sigilo da fonte,\nquando necessário ao exercício profissional (ex.: jornalismo)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 5",
+                    "url": "conteudo/slides/DC2_aula5_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n7wlli3zrb5f",
+                "label": "Inc. XV — Liberdade de locomoção",
+                "children": [
+                  {
+                    "id": "nyveahqpnb5f",
+                    "label": "Livre a locomoção no território nacional EM TEMPO DE PAZ — qualquer pessoa pode,\nnos termos da lei, entrar, permanecer ou sair com seus bens",
+                    "children": []
+                  },
+                  {
+                    "id": "nfrp6onamb5f",
+                    "label": "Lesão à locomoção → habeas corpus",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 5",
+                    "url": "conteudo/slides/DC2_aula5_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nt6wrod8jb5f",
+                "label": "Inc. XVI — Direito de reunião",
+                "children": [
+                  {
+                    "id": "nk3j1qn5yb5f",
+                    "label": "Pacificamente",
+                    "children": []
+                  },
+                  {
+                    "id": "nvysxdtq6b5f",
+                    "label": "Sem armas",
+                    "children": []
+                  },
+                  {
+                    "id": "nqt1zk5cab5f",
+                    "label": "Em locais abertos ao público",
+                    "children": []
+                  },
+                  {
+                    "id": "n6wqxxoi9b5f",
+                    "label": "Independentemente de autorização",
+                    "children": []
+                  },
+                  {
+                    "id": "n3ej3h24pb5f",
+                    "label": "Prévio aviso à autoridade competente (aviso ≠ autorização)",
+                    "children": []
+                  },
+                  {
+                    "id": "n2hfzklq2b5f",
+                    "label": "Não frustrar outra reunião marcada antes para o mesmo local",
+                    "children": []
+                  },
+                  {
+                    "id": "njvmbr2lzb5f",
+                    "label": "Lesão ao direito de reunião → mandado de segurança (não HC)",
+                    "children": []
+                  },
+                  {
+                    "id": "nxtug8zj1b5f",
+                    "label": "STF (RE 806.339): aviso prévio = veiculação de informação que permita ao poder público\nzelar pela reunião pacífica ou evitar frustrar outra no mesmo local",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 5",
+                    "url": "conteudo/slides/DC2_aula5_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n8ukhhmm7b5f",
+                "label": "Incs. XVII a XXI — Liberdade de associação",
+                "children": [
+                  {
+                    "id": "nsisge59eb5f",
+                    "label": "Para fins lícitos",
+                    "children": []
+                  },
+                  {
+                    "id": "nn42s1gt4b5f",
+                    "label": "Vedada a de caráter paramilitar",
+                    "children": []
+                  },
+                  {
+                    "id": "nmfzdaomvb5f",
+                    "label": "Criação independe de autorização (cooperativas, na forma da lei) — vedada interferência estatal",
+                    "children": []
+                  },
+                  {
+                    "id": "nwb930xl9b5f",
+                    "label": "SUSPENSÃO: por decisão judicial, mesmo sem trânsito em julgado",
+                    "children": []
+                  },
+                  {
+                    "id": "nu2ic8wo9b5f",
+                    "label": "DISSOLUÇÃO: só por decisão judicial transitada em julgado",
+                    "children": []
+                  },
+                  {
+                    "id": "nnu2pmi36b5f",
+                    "label": "Ninguém pode ser compelido a associar-se ou a permanecer associado",
+                    "children": []
+                  },
+                  {
+                    "id": "ncdcioipfb5f",
+                    "label": "Representa filiados (judicial ou extrajudicialmente) quando EXPRESSAMENTE autorizada —\nSTF: ato individual ou assembleia; cláusula genérica do estatuto não basta",
+                    "children": []
+                  },
+                  {
+                    "id": "n9001ix58b5f",
+                    "label": "Súmula 629 STF: MS coletivo por entidade de classe INDEPENDE de autorização dos associados\n(substituto processual)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 5",
+                    "url": "conteudo/slides/DC2_aula5_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nyned1p8eb5f",
+                "label": "Incs. XXII e XXIII — Propriedade e função social",
+                "children": [
+                  {
+                    "id": "n1qvu207ub5f",
+                    "label": "XXII: é garantido o direito de propriedade",
+                    "children": []
+                  },
+                  {
+                    "id": "n86pc7e14b5f",
+                    "label": "XXIII: a propriedade atenderá a sua função social\nex.: terreno usado para fins especulativos (art. 182, § 4º)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nziwlg4e4b5f",
+                "label": "Inc. XXIV — Desapropriação",
+                "children": [
+                  {
+                    "id": "nkhcb12xnb5f",
+                    "label": "Transferência compulsória de bem privado ao domínio público — por necessidade ou utilidade\npública, ou interesse social",
+                    "children": []
+                  },
+                  {
+                    "id": "npy57oz3pb5f",
+                    "label": "Regra: justa e PRÉVIA indenização EM DINHEIRO, ressalvados os casos da CF",
+                    "children": []
+                  },
+                  {
+                    "id": "nyp0y6aepb5f",
+                    "label": "Exceções: TDP — urbana (art. 182, § 4º, III) · TDA — agrária (art. 184)\n· desapropriação-sanção, SEM pagamento (art. 243)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "njsqfcyvpb5f",
+                "label": "Inc. XXV — Requisição administrativa",
+                "children": [
+                  {
+                    "id": "n8udwq5job5f",
+                    "label": "Iminente perigo público → a autoridade competente pode USAR propriedade particular",
+                    "children": []
+                  },
+                  {
+                    "id": "nlwx47ce5b5f",
+                    "label": "Uso temporário — não transfere a propriedade",
+                    "children": []
+                  },
+                  {
+                    "id": "nm6lbh2n5b5f",
+                    "label": "Indenização ULTERIOR, e só se houver dano",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "nwfcct1axb5f",
+                "label": "Inc. XXVI — Pequena propriedade rural",
+                "children": [
+                  {
+                    "id": "ndv007w7kb5f",
+                    "label": "Requisitos cumulativos: pequena · assim definida em lei · trabalhada pela família",
+                    "children": []
+                  },
+                  {
+                    "id": "nyo8yanz8b5f",
+                    "label": "Impenhorável para débitos da sua atividade produtiva (ex.: crédito agrário)",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "ng3qs92qqb5f",
+                "label": "Incs. XXVII e XXVIII — Direitos autorais",
+                "children": [
+                  {
+                    "id": "nk76y5csvb5f",
+                    "label": "Direito exclusivo do autor, transmissível aos herdeiros pelo tempo que a lei fixar (não é perpétuo)",
+                    "children": []
+                  },
+                  {
+                    "id": "nfxp94n6rb5f",
+                    "label": "Proteção à reprodução da imagem e voz humanas, INCLUSIVE nas atividades desportivas",
+                    "children": []
+                  },
+                  {
+                    "id": "n0fx6we1mb5f",
+                    "label": "Direito de fiscalizar o aproveitamento econômico das obras",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "n59atlgrsb5f",
+                "label": "Inc. XXIX — Propriedade industrial",
+                "children": [
+                  {
+                    "id": "n36z49n8db5f",
+                    "label": "Privilégio TEMPORÁRIO aos autores de inventos industriais (nunca permanente)",
+                    "children": []
+                  },
+                  {
+                    "id": "ncjerf4a0b5f",
+                    "label": "Proteção às criações industriais, marcas, nomes de empresas e outros signos distintivos",
+                    "children": []
+                  },
+                  {
+                    "id": "n09yxbnyab5f",
+                    "label": "Finalidade: interesse social e desenvolvimento tecnológico e econômico do País",
+                    "children": []
+                  }
+                ],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  },
+                  {
+                    "label": "Slide DC2 — aula 6",
+                    "url": "conteudo/slides/DC2_aula6_slide.pdf",
+                    "kind": "slide"
+                  }
+                ],
+                "collapsed": true
+              },
+              {
+                "id": "no0k3bqcib5f",
+                "label": "Incs. XXX a XXXIV — Herança, consumidor, informação, petição e certidões",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "n473mp3qwb5f",
+                "label": "Incs. XXXV a XXXVIII — Acesso à Justiça, direito adquirido, juízo de exceção, júri",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "n6ygzki9xb5f",
+                "label": "Incs. XL a LIII — Garantias penais (retroatividade, crimes, penas, extradição)",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "npvttpykub5f",
+                "label": "Incs. LIV a LXVII — Devido processo, provas e prisão",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "n2bbgoz6nb5f",
+                "label": "Incs. LXVIII a LXXIII — Remédios constitucionais (HC, MS, MI, HD, ação popular)",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "ns7tucow9b5f",
+                "label": "Incs. LXXIV a LXXIX — Assistência jurídica, gratuidades, duração razoável, dados pessoais",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              },
+              {
+                "id": "ne0i6m3e7b5f",
+                "label": "§§ 1º a 4º — Aplicabilidade imediata, rol aberto, tratados de direitos humanos, TPI",
+                "children": [],
+                "refs": [
+                  {
+                    "label": "CF/88 — art. 5º (Planalto)",
+                    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art5",
+                    "kind": "cf"
+                  }
+                ]
+              }
+            ],
             "refs": [
               {
                 "label": "CF/88 — art. 5º (Planalto)",
@@ -690,8 +1693,7 @@
             "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#tituloii",
             "kind": "cf"
           }
-        ],
-        "collapsed": true
+        ]
       },
       {
         "id": "n3vo2gvxb5f",
