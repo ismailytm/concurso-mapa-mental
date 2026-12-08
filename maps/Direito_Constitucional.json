@@ -86,12 +86,51 @@
             "collapsed": true
           },
           {
+            "id": "ntx3p8tlsb5f",
+            "label": "Forma de Estado, de governo, sistema e regime",
+            "children": [
+              {
+                "id": "ngy69zinb5f",
+                "label": "O Estado Fede — Forma de Estado: Federação\nComo o poder se distribui no território?\n(organização territorial, poder descentralizado, união indissolúvel)",
+                "children": []
+              },
+              {
+                "id": "nxjatsaeb5f",
+                "label": "A República é Fogo — Forma de governo: República (chefia do Estado)\nComo se escolhe o chefe de Estado?",
+                "children": []
+              },
+              {
+                "id": "ntczsj87b5f",
+                "label": "O Presidente é Sistemático — Sistema de governo: Presidencialismo (relação Executivo × Legislativo)\nComo o Executivo se relaciona com o Legislativo?",
+                "children": []
+              },
+              {
+                "id": "nc0uw685b5f",
+                "label": "O Regime é Democrático — Regime político: Democracia (semidireta / participativa)\nQuem é o titular do poder?",
+                "children": []
+              },
+              {
+                "id": "np5s6baskb5f",
+                "label": "Pegadinha: Federação é forma de ESTADO, não de governo",
+                "children": []
+              }
+            ],
+            "refs": [
+              {
+                "label": "Slide — aula 2",
+                "url": "conteudo/slides/DC1_aula2_slide.pdf",
+                "kind": "slide"
+              }
+            ],
+            "collapsed": true
+          },
+          {
             "id": "nu329vefb5f",
-            "label": "Princípio Federativo",
+            "label": "Princípio Federativo (arts. 1º e 18)",
             "children": [
               {
                 "id": "n4ixp5qlb5f",
-                "label": "Arts. 1º e 18º",
+                "label": "Arts. 1º e 18",
                 "children": []
               },
               {
@@ -152,28 +191,6 @@
                   }
                 ],
                 "collapsed": true
-              },
-              {
-                "id": "n22w1tajb5f",
-                "label": "Estado Democrático de Direito (art. 1º, parte final)",
-                "children": [
-                  {
-                    "id": "n950s296b5f",
-                    "label": "Estado Democrático: poder do povo; espécies de democracia —\ndireta · indireta (representativa) · semidireta (participativa) = Brasil",
-                    "children": []
-                  },
-                  {
-                    "id": "nys1w8aib5f",
-                    "label": "Estado de Direito: observância das leis; criado em oposição ao antigo Estado de Polícia",
-                    "children": []
-                  },
-                  {
-                    "id": "n3salcneb5f",
-                    "label": "Instrumentos de participação: plebiscito (prévio) · referendo (posterior) ·\niniciativa popular · ação popular · júri",
-                    "children": []
-                  }
-                ],
-                "collapsed": true
               }
             ],
             "refs": [
@@ -197,30 +214,91 @@
           },
           {
             "id": "nectovvob5f",
-            "label": "Princípio Republicano",
+            "label": "Princípio Republicano (art. 1º)",
             "children": [
               {
-                "id": "ngy69zinb5f",
-                "label": "O Estado Fede — Forma de Estado: Federação\n(organização territorial, poder descentralizado, união indissolúvel)",
+                "id": "nqpwxatyeb5f",
+                "label": "Art. 1º",
                 "children": []
               },
               {
-                "id": "nxjatsaeb5f",
-                "label": "A República é Fogo — Forma de governo: República (chefia do Estado)",
+                "id": "n2tsig6h4b5f",
+                "label": "Forma de governo",
                 "children": []
               },
               {
-                "id": "ntczsj87b5f",
-                "label": "O Presidente é Sistemático — Sistema de governo: Presidencialismo (relação Executivo × Legislativo)",
+                "id": "ny7m8t801b5f",
+                "label": "Características: eleição, mandato (alternância no poder) e dever de prestar contas",
                 "children": []
               },
               {
-                "id": "nc0uw685b5f",
-                "label": "O Regime é Democrático — Regime político: Democracia (semidireta / participativa)",
+                "id": "ne7m1bb8ub5f",
+                "label": "Não é cláusula pétrea",
+                "children": []
+              },
+              {
+                "id": "nbe0iycd7b5f",
+                "label": "Divergência: limitação material implícita (art. 2º do ADCT)",
                 "children": []
               }
             ],
+            "refs": [
+              {
+                "label": "CF/88 — art. 1º (Planalto)",
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1",
+                "kind": "cf"
+              },
+              {
+                "label": "Slide — aula 2",
+                "url": "conteudo/slides/DC1_aula2_slide.pdf",
+                "kind": "slide"
+              },
+              {
+                "label": "Figura — Princípio Republicano (slide aula 2)",
+                "url": "conteudo/figuras/dc1/aula2p3_principio-republicano.png",
+                "kind": "figura"
+              }
+            ],
             "collapsed": true
+          },
+          {
+            "id": "n22w1tajb5f",
+            "label": "Princípio do Estado Democrático de Direito (art. 1º)",
+            "children": [
+              {
+                "id": "n950s296b5f",
+                "label": "Estado Democrático: poder do povo; espécies de democracia —\ndireta · indireta (representativa) · semidireta (participativa) = Brasil",
+                "children": []
+              },
+              {
+                "id": "nys1w8aib5f",
+                "label": "Estado de Direito: observância das leis; criado em oposição ao antigo Estado de Polícia",
+                "children": []
+              },
+              {
+                "id": "n3salcneb5f",
+                "label": "Instrumentos de participação: plebiscito (prévio) · referendo (posterior) ·\niniciativa popular · ação popular · júri",
+                "children": []
+              }
+            ],
+            "collapsed": true,
+            "refs": [
+              {
+                "label": "CF/88 — art. 1º (Planalto)",
+                "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#art1",
+                "kind": "cf"
+              },
+              {
+                "label": "Slide — aula 2",
+                "url": "conteudo/slides/DC1_aula2_slide.pdf",
+                "kind": "slide"
+              },
+              {
+                "label": "Figura — Estado Democrático de Direito (slide aula 2)",
+                "url": "conteudo/figuras/dc1/aula2p5_estado-democratico-de-direito.png",
+                "kind": "figura"
+              }
+            ]
           },
           {
             "id": "nhjc3juqb5f",
@@ -327,12 +405,11 @@
                 "url": "conteudo/figuras/dc1/aula2p9_separacao-dos-poderes.png",
                 "kind": "figura"
               }
-            ],
-            "collapsed": true
+            ]
           },
           {
             "id": "nc0tutmqb5f",
-            "label": "Art. 3º — Objetivos fundamentais (CON GA ER PRO)",
+            "label": "Art. 3º — Objetivos fundamentais (CO GA ER PRO)",
             "children": [
               {
                 "id": "n35byn5ib5f",
@@ -543,7 +620,7 @@
       },
       {
         "id": "n1pzwo4kb5f",
-        "label": "TÍTULO II — Dos Direitos e Garantias Fundamentais (arts. 5º a 17º)",
+        "label": "TÍTULO II — Dos Direitos e Garantias Fundamentais (arts. 5º a 17)",
         "children": [
           {
             "id": "no1ea94yb5f",
@@ -617,7 +694,7 @@
       },
       {
         "id": "n3vo2gvxb5f",
-        "label": "TÍTULO III — Da Organização do Estado (arts. 37º a 41º)",
+        "label": "TÍTULO III — Da Organização do Estado (arts. 18 a 43)",
         "children": [
           {
             "id": "nqg432gpb5f",
